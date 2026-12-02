@@ -31,6 +31,7 @@ const navItems = [
             { label: 'Consultancy & MoU', path: '/consultancy' },
         ]
     },
+    { label: 'Study Abroad Program Australia', path: '/study-abroad-australia' },
     {
         label: 'More',
         path: '#',
