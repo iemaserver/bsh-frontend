@@ -23,4 +23,19 @@ export const STUDY_ABROAD_DAYS = [
             { src: '/unsw-day1-speaker.jpeg', caption: 'Speaker addressing the students' },
         ],
     },
+    {
+        id: 'day-2',
+        label: 'Day 2',
+        date: '15 May 2025',
+        title: 'Day 2 at UNSW, Australia',
+        description: 'Day 2 of the Study Abroad Program at the University of New South Wales (UNSW), Sydney, Australia.',
+        photos: [
+            { src: '/unsw-day2-speaker-introduction.jpeg', caption: 'Guest session at UNSW — speaker introduction' },
+            { src: '/unsw-day2-guest-speaker-session.jpeg', caption: 'Guest speaker addressing the students' },
+            { src: '/unsw-day2-cyber-security-session.jpeg', caption: 'Session on cyber security trends' },
+            { src: '/unsw-day2-student-interaction.jpeg', caption: 'Students interacting with the speaker' },
+            { src: '/unsw-day2-data-engineering-session.jpeg', caption: 'Session on data engineering at Mathews Theatres, UNSW' },
+            { src: '/unsw-day2-students-attending.jpeg', caption: 'Students attending the data engineering session' },
+        ],
+    },
 ];
