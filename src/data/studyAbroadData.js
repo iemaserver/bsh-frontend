@@ -38,4 +38,22 @@ export const STUDY_ABROAD_DAYS = [
             { src: '/unsw-day2-students-attending.jpeg', caption: 'Students attending the data engineering session' },
         ],
     },
+    {
+        id: 'day-3',
+        label: 'Day 3',
+        date: '16 May 2025',
+        title: 'Day 3 at UNSW, Australia — ICELTS 2025, Day 1',
+        description: 'Day 3 of the Study Abroad Program at the University of New South Wales (UNSW), Sydney, Australia, coinciding with Day 1 of ICELTS 2025 (International Conference on English Learning & Teaching Skills).',
+        photos: [
+            { src: '/unsw-day3-icelts-welcome-session.jpeg', caption: 'Welcome session — ICELTS 2025, Day 1, with online participants on screen' },
+            { src: '/unsw-day3-icelts-book-of-abstracts-release-1.jpeg', caption: 'Release of the Book of Abstracts — ICELTS 2025' },
+            { src: '/unsw-day3-icelts-book-of-abstracts-release-2.jpeg', caption: 'Release of the Book of Abstracts — ICELTS 2025' },
+            { src: '/unsw-day3-icelts-book-of-abstracts-release-3.jpeg', caption: 'Release of the Book of Abstracts — ICELTS 2025' },
+            { src: '/unsw-day3-icelts-dignitaries-mementos-1.jpeg', caption: 'Dignitaries with mementos during the ICELTS 2025 session' },
+            { src: '/unsw-day3-icelts-dignitaries-mementos-2.jpeg', caption: 'Dignitaries and organisers at Mathews Theatres, UNSW' },
+            { src: '/unsw-day3-icelts-technical-session.jpeg', caption: 'Technical session in progress at Mathews Theatres, UNSW' },
+            { src: '/unsw-day3-icelts-paper-presentation-abstract.jpeg', caption: 'Student paper presentation at ICELTS 2025' },
+            { src: '/unsw-day3-icelts-paper-presentation-literary-recovery.jpeg', caption: 'Student presentation on “Revolutionising Literary Recovery”' },
+        ],
+    },
 ];
