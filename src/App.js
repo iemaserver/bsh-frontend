@@ -35,6 +35,7 @@ import Awards from '@/pages/Awards';
 import Gallery from '@/pages/Gallery';
 import Consultancy from '@/pages/Consultancy';
 import Facilities from '@/pages/Facilities';
+import StudyAbroad from '@/pages/StudyAbroad';
 
 // Admin Pages
 import AdminLogin from '@/pages/admin/Login';
@@ -125,6 +126,7 @@ function AppContent() {
                         <Route path="/awards/faculty" element={<PublicLayout><Awards /></PublicLayout>} />
                         <Route path="/awards/student" element={<PublicLayout><Awards /></PublicLayout>} />
                         <Route path="/gallery" element={<PublicLayout><Gallery /></PublicLayout>} />
+                        <Route path="/study-abroad-australia" element={<PublicLayout><StudyAbroad /></PublicLayout>} />
                         <Route path="/consultancy" element={<PublicLayout><Consultancy /></PublicLayout>} />
                         <Route path="/facilities" element={<PublicLayout><Facilities /></PublicLayout>} />
                         <Route path="/contact" element={<PublicLayout><Contact /></PublicLayout>} />
