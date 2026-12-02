@@ -98,6 +98,33 @@ Prof. Samapika Das Biswas, Prof. Debasmita Bhattacharya, Prof. Ranabir Banik, Pr
     linkUrl: '/tech-glow-2026-flyer.jpeg',
   },
   {
+    id: 'amr-proteins-to-pills-lecture-2026',
+    category: 'Distinguished Lecture',
+    title: 'World AMR Awareness Week — Distinguished Lecture: From Proteins to Pills — Dr. Sourav Pal',
+    description: `FROM PROTEINS TO PILLS: How Computers Help Us Discover New Medicine
+
+Date: 21 November 2026 (10:00 AM – 11:15 AM) | Mode: Online
+
+The IEEE EMBS IEM Student Branch Chapter, in association with the Department of Basic Science and Humanities, Institute of Engineering & Management (IEM), Kolkata, organised a Distinguished Lecture on 21 November 2026 as part of its academic activities during World Antimicrobial Resistance (AMR) Awareness Week.
+
+The lecture featured Dr. Sourav Pal of Mayo Clinic, Jacksonville, Florida, USA, as the invited speaker. He delivered an engaging talk entitled “From Proteins to Pills: How Computers Help Us Discover New Medicine,” highlighting the role of computational approaches in contemporary drug discovery.
+
+Dr. Pal discussed how computational tools support the identification and evaluation of potential drug molecules, with emphasis on protein-based research, molecular modelling, and computer-aided drug discovery. The session introduced participants to target-based and ligand-based drug discovery strategies and explained their relevance to the development of potential therapeutics and the broader challenge of antimicrobial resistance.
+
+The lecture offered students and faculty members valuable exposure to the interdisciplinary interface of biology, computational science, and pharmaceutical research. The online session witnessed the participation of 104 attendees and provided an opportunity to learn about emerging approaches that can contribute to faster and more informed drug discovery.
+
+The program was organized by Prof. Sanatan Ghosh, with Prof. Ruchira Mukherjee as Co-organiser. The organisers gratefully acknowledge the support and encouragement of the IEM-UEM Group, the institutional leadership, the Head of the Department, faculty members, and the IEEE EMBS IEM Student Branch Chapter in making the programme successful.`,
+    date: '2026-11-21',
+    imageUrl: '/amr-proteins-to-pills-lecture-2026-flyer.jpeg',
+    images: [
+      '/amr-proteins-to-pills-lecture-2026-flyer.jpeg',
+      '/amr-proteins-to-pills-lecture-2026-1.jpeg',
+      '/amr-proteins-to-pills-lecture-2026-2.jpeg',
+      '/amr-proteins-to-pills-lecture-2026-3.jpeg',
+    ],
+    linkUrl: '/amr-proteins-to-pills-lecture-2026-flyer.jpeg',
+  },
+  {
     id: 'iks-khamti-ramayana-lecture-2026',
     category: 'Distinguished Lecture',
     title: 'IKS Outreach Lecture Series: Indigenous Retellings of the Rama Story — The Khamti Ramayana',
