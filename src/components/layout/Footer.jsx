@@ -26,6 +26,7 @@ const footerLinks = {
         { label: 'Events', path: '/events' },
         { label: 'Clubs & Chapters', path: '/clubs' },
         { label: 'Awards', path: '/awards' },
+        { label: 'Study Abroad Program Australia', path: '/study-abroad-australia' },
         { label: 'Photo Gallery', path: '/gallery' },
     ],
 };
