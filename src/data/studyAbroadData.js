@@ -108,6 +108,19 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
     {
+        id: 'lab-visit-2',
+        label: 'Lab Visit 2 SAP 2025',
+        date: 'May 2025',
+        title: 'Lab Visit 2 — AR/VR Lab (Oculus 3) at UNSW Sydney (SAP 2025)',
+        description: 'Visit to the AR/VR Lab (Oculus 3) at the University of New South Wales (UNSW), Sydney, Australia, as part of the Study Abroad Program (SAP) 2025.',
+        photos: [
+            { src: '/unsw-lab-visit-2-briefing.jpeg', caption: 'Briefing at the AR/VR Lab, UNSW Sydney' },
+            { src: '/unsw-lab-visit-2-vr-headsets-1.jpeg', caption: 'Students trying VR headsets at the AR/VR Lab' },
+            { src: '/unsw-lab-visit-2-vr-headsets-2.jpeg', caption: 'Students and lab team during the VR demonstration' },
+            { src: '/unsw-lab-visit-2-memento.jpeg', caption: 'Presentation of a memento to the AR/VR Lab team' },
+        ],
+    },
+    {
         id: 'poster-presentation-1',
         label: 'Poster Presentation SAP 2025',
         date: '17 May 2025',
