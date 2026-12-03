@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Plane, Calendar, MapPin, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Plane, Calendar, MapPin, X, ChevronLeft, ChevronRight, ArrowLeft } from 'lucide-react';
 import { STUDY_ABROAD_PROGRAM, STUDY_ABROAD_DAYS } from '@/data/studyAbroadData';
 
 export default function StudyAbroad() {
@@ -38,6 +39,9 @@ export default function StudyAbroad() {
         <div className="min-h-screen pt-24 pb-16">
             <section className="bg-gradient-to-br from-red-500/10 via-amber-500/10 to-yellow-500/10 py-16">
                 <div className="container mx-auto px-6">
+                    <Link to="/study-abroad" className="inline-flex items-center gap-1 text-sm font-medium text-red-800 hover:underline mb-6">
+                        <ArrowLeft className="w-4 h-4" /> All Study Abroad Programs
+                    </Link>
                     <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center">
                         <div className="w-16 h-16 bg-red-500/15 rounded-2xl flex items-center justify-center mx-auto mb-6">
                             <Plane className="w-8 h-8 text-red-700" />
