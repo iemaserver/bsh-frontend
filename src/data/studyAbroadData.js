@@ -73,6 +73,23 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
     {
+        id: 'day-5',
+        label: 'Day 5',
+        date: '18 May 2025',
+        title: 'Day 5 at UNSW, Australia — ICELTS 2025, Day 3',
+        description: 'Day 5 of the Study Abroad Program at the University of New South Wales (UNSW), Sydney, Australia, coinciding with Day 3 of ICELTS 2025 (International Conference on English Learning & Teaching Skills).',
+        photos: [
+            { src: '/unsw-day5-icelts-quantum-ai-session.jpeg', caption: 'Session on Quantum AI innovations for fintech and cybersecurity — ICELTS 2025, Day 3' },
+            { src: '/unsw-day5-icelts-quantum-finance-speaker-1.jpeg', caption: 'Speaker presenting on quantum computers in finance' },
+            { src: '/unsw-day5-icelts-quantum-finance-speaker-2.jpeg', caption: 'Speaker presenting on quantum computers in finance' },
+            { src: '/unsw-day5-icelts-memento-unsw-sign.jpeg', caption: 'Presentation of a memento in front of the UNSW Sydney sign' },
+            { src: '/unsw-day5-icelts-delegates-discussion.jpeg', caption: 'Informal discussion among the delegates' },
+            { src: '/unsw-day5-icelts-certificates-participants.jpeg', caption: 'Participants with their certificates' },
+            { src: '/unsw-day5-icelts-group-with-certificates-1.jpeg', caption: 'Group photograph of participants with their certificates' },
+            { src: '/unsw-day5-icelts-group-with-certificates-2.jpeg', caption: 'Group photograph of participants with their certificates' },
+        ],
+    },
+    {
         id: 'lab-visit-1',
         label: 'Lab Visit 1 SAP 2025',
         date: '16 May 2025',
