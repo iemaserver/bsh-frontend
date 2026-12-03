@@ -72,6 +72,12 @@ export const CONFERENCES_FALLBACK = [
       '/unsw-day5-icelts-certificates-participants.jpeg',
       '/unsw-day5-icelts-group-with-certificates-1.jpeg',
       '/unsw-day5-icelts-group-with-certificates-2.jpeg',
+      '/media-coverage-sap-2025-english-report.jpeg',
+      '/media-coverage-sap-2025-english-report-page.jpeg',
+      '/media-coverage-sap-2025-bengali-icaels-icelts-report.jpeg',
+      '/media-coverage-sap-2025-bengali-icaels-icelts-report-screenshot.jpeg',
+      '/media-coverage-sap-2025-hindi-icaels-icelts-report.jpeg',
+      '/media-coverage-sap-2025-hindi-icaels-icelts-report-screenshot.jpeg',
     ],
   },
 ];
