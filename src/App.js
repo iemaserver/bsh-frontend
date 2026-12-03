@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster } from 'sonner';
 import { AnimatePresence } from 'framer-motion';
 
@@ -36,6 +36,7 @@ import Gallery from '@/pages/Gallery';
 import Consultancy from '@/pages/Consultancy';
 import Facilities from '@/pages/Facilities';
 import StudyAbroad from '@/pages/StudyAbroad';
+import StudyAbroadHome from '@/pages/StudyAbroadHome';
 
 // Admin Pages
 import AdminLogin from '@/pages/admin/Login';
@@ -126,7 +127,9 @@ function AppContent() {
                         <Route path="/awards/faculty" element={<PublicLayout><Awards /></PublicLayout>} />
                         <Route path="/awards/student" element={<PublicLayout><Awards /></PublicLayout>} />
                         <Route path="/gallery" element={<PublicLayout><Gallery /></PublicLayout>} />
-                        <Route path="/study-abroad-australia" element={<PublicLayout><StudyAbroad /></PublicLayout>} />
+                        <Route path="/study-abroad" element={<PublicLayout><StudyAbroadHome /></PublicLayout>} />
+                        <Route path="/study-abroad/australia" element={<PublicLayout><StudyAbroad /></PublicLayout>} />
+                        <Route path="/study-abroad-australia" element={<Navigate to="/study-abroad/australia" replace />} />
                         <Route path="/consultancy" element={<PublicLayout><Consultancy /></PublicLayout>} />
                         <Route path="/facilities" element={<PublicLayout><Facilities /></PublicLayout>} />
                         <Route path="/contact" element={<PublicLayout><Contact /></PublicLayout>} />
