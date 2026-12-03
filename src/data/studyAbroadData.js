@@ -57,6 +57,22 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
     {
+        id: 'day-4',
+        label: 'Day 4',
+        date: '17 May 2025',
+        title: 'Day 4 at UNSW, Australia — ICELTS 2025, Day 2',
+        description: 'Day 4 of the Study Abroad Program at the University of New South Wales (UNSW), Sydney, Australia, coinciding with Day 2 of ICELTS 2025 (International Conference on English Learning & Teaching Skills).',
+        photos: [
+            { src: '/unsw-day4-icelts-ai-solutions-session.jpeg', caption: 'Session on building AI solutions — ICELTS 2025, Day 2' },
+            { src: '/unsw-day4-icelts-ai-solutions-audience.jpeg', caption: 'Speaker interacting with the audience during the AI solutions session' },
+            { src: '/unsw-day4-icelts-publication-release-1.jpeg', caption: 'Dignitaries releasing a conference publication — ICELTS 2025' },
+            { src: '/unsw-day4-icelts-publication-release-2.jpeg', caption: 'Dignitaries releasing a conference publication — ICELTS 2025' },
+            { src: '/unsw-day4-icelts-ai-iot-literature-pedagogy.jpeg', caption: 'Session on “AI and IoT Impacting Literature and Pedagogy”' },
+            { src: '/unsw-day4-icelts-speaker-addressing-audience.jpeg', caption: 'Speaker addressing the audience at Mathews Theatres, UNSW' },
+            { src: '/unsw-day4-icelts-technical-session.jpeg', caption: 'Technical session in progress at Mathews Theatres, UNSW' },
+        ],
+    },
+    {
         id: 'lab-visit-1',
         label: 'Lab Visit 1 SAP 2025',
         date: '16 May 2025',
