@@ -75,3 +75,20 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
 ];
+
+// Countries shown on the main "Study Abroad Program" page and in the menu.
+// To add a new country later:
+//  1. Add an object here (id, name, path, university, cover photo, summary).
+//  2. Create a page + data file for it (copy StudyAbroad.jsx / this file's STUDY_ABROAD_DAYS).
+//  3. Add a Route in src/App.js and a child item under "Study Abroad Program" in the Navbar.
+export const STUDY_ABROAD_COUNTRIES = [
+    {
+        id: 'australia',
+        name: 'Australia',
+        path: '/study-abroad/australia',
+        university: 'University of New South Wales (UNSW), Sydney',
+        cover: '/unsw-day1-group-photo.jpeg',
+        year: '2025',
+        summary: 'Study Abroad Program 2025 at UNSW Sydney — daily photographs, ICELTS 2025 and a State-of-the-Art Lab Visit.',
+    },
+];
