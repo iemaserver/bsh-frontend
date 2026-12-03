@@ -90,6 +90,19 @@ export const STUDY_ABROAD_DAYS = [
             { src: '/unsw-day3-lab-visit-group-photo-campus.jpeg', caption: 'Group photograph on the UNSW campus' },
         ],
     },
+    {
+        id: 'poster-presentation-1',
+        label: 'Poster Presentation SAP 2025',
+        date: '17 May 2025',
+        title: 'Poster Presentation — ICELTS 2025, Day 2 (SAP 2025)',
+        description: 'Poster Presentation during Day 2 of ICELTS 2025 at the University of New South Wales (UNSW), Sydney, Australia, as part of the Study Abroad Program (SAP) 2025.',
+        photos: [
+            { src: '/unsw-day4-poster-poster-discussion.jpeg', caption: 'Poster presentation at ICELTS 2025 — discussion at the poster board' },
+            { src: '/unsw-day4-poster-students-working.jpeg', caption: 'Students working together on a laptop' },
+            { src: '/unsw-day4-poster-author-digital-age.jpeg', caption: 'Poster presentation: “AI and the Role of the Author in the Digital Age”' },
+            { src: '/unsw-day4-poster-posters-display.jpeg', caption: 'Posters on display at Mathews Theatres, UNSW' },
+        ],
+    },
 ];
 
 // Countries shown on the main "Study Abroad Program" page and in the menu.
