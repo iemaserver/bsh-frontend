@@ -60,6 +60,10 @@ export const CONFERENCES_FALLBACK = [
       '/unsw-day4-icelts-ai-iot-literature-pedagogy.jpeg',
       '/unsw-day4-icelts-speaker-addressing-audience.jpeg',
       '/unsw-day4-icelts-technical-session.jpeg',
+      '/unsw-day4-poster-poster-discussion.jpeg',
+      '/unsw-day4-poster-students-working.jpeg',
+      '/unsw-day4-poster-author-digital-age.jpeg',
+      '/unsw-day4-poster-posters-display.jpeg',
     ],
   },
 ];
