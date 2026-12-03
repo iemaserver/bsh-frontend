@@ -10,6 +10,7 @@ export default function StudyAbroad() {
 
     const day = STUDY_ABROAD_DAYS.find((d) => d.id === activeDay) || STUDY_ABROAD_DAYS[0];
     const photos = day.photos;
+    const isDocs = day.layout === 'documents'; // tall images such as newspaper clippings
 
     const closeLightbox = () => {
         setLightboxIndex(null);
@@ -84,7 +85,7 @@ export default function StudyAbroad() {
                         {day.description && <p className="text-muted-foreground max-w-2xl mx-auto mt-3">{day.description}</p>}
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div className={isDocs ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5' : 'grid grid-cols-1 md:grid-cols-2 gap-5'}>
                         {photos.map((p, i) => (
                             <motion.button
                                 key={p.src}
@@ -95,15 +96,15 @@ export default function StudyAbroad() {
                                 onClick={() => openLightbox(i)}
                                 className={
                                     'group text-left rounded-xl overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-lg transition-shadow ' +
-                                    (i === 0 ? 'md:col-span-2' : '')
+                                    (i === 0 && !isDocs ? 'md:col-span-2' : '')
                                 }
                             >
-                                <div className="overflow-hidden bg-slate-100">
+                                <div className={isDocs ? 'overflow-hidden bg-slate-100 aspect-[3/4]' : 'overflow-hidden bg-slate-100'}>
                                     <img
                                         src={p.src}
                                         alt={p.caption}
                                         loading="lazy"
-                                        className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                                        className={isDocs ? 'w-full h-full object-contain object-top' : 'w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-300'}
                                     />
                                 </div>
                                 <p className="px-4 py-3 text-sm text-muted-foreground">{p.caption}</p>
