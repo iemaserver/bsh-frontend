@@ -120,6 +120,24 @@ export const STUDY_ABROAD_DAYS = [
             { src: '/unsw-day4-poster-posters-display.jpeg', caption: 'Posters on display at Mathews Theatres, UNSW' },
         ],
     },
+    {
+        id: 'media-coverage',
+        label: 'Media Coverage SAP 2025',
+        date: 'May 2025',
+        layout: 'documents',
+        title: 'Media Coverage — Study Abroad Program and ICELTS 2025 at UNSW',
+        description: 'Press coverage in English, Bengali and Hindi newspapers of the Study Abroad Program and of ICAELS-2025 and ICELTS-2025 at the University of New South Wales (UNSW), Sydney, Australia.',
+        photos: [
+            { src: '/media-coverage-sap-2025-english-report.jpeg', caption: 'English-language report: “Scholars from around the globe converge at UNSW for ICAELS-2025 and ICELTS-2025” (24 May 2025)' },
+            { src: '/media-coverage-sap-2025-english-report-page.jpeg', caption: 'English-language report as published on the newspaper page' },
+            { src: '/media-coverage-sap-2025-bengali-icaels-icelts-report.jpeg', caption: 'Bengali-language report on ICAELS-2025 and ICELTS-2025 at UNSW' },
+            { src: '/media-coverage-sap-2025-bengali-icaels-icelts-report-screenshot.jpeg', caption: 'Bengali-language report on ICAELS-2025 and ICELTS-2025 (screenshot)' },
+            { src: '/media-coverage-sap-2025-hindi-icaels-icelts-report.jpeg', caption: 'Hindi-language report on ICAELS-2025 and ICELTS-2025 at UNSW (24 May 2025)' },
+            { src: '/media-coverage-sap-2025-hindi-icaels-icelts-report-screenshot.jpeg', caption: 'Hindi-language report on ICAELS-2025 and ICELTS-2025 (screenshot)' },
+            { src: '/media-coverage-sap-2025-bengali-study-abroad-report.jpeg', caption: 'Bengali-language report on the Study Abroad Program and the Smart Systems Symposium, Sydney' },
+            { src: '/media-coverage-sap-2025-bengali-study-abroad-report-screenshot.jpeg', caption: 'Bengali-language report on the Study Abroad Program (screenshot)' },
+        ],
+    },
 ];
 
 // Countries shown on the main "Study Abroad Program" page and in the menu.
