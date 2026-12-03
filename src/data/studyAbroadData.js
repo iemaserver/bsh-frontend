@@ -134,6 +134,21 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
     {
+        id: 'oral-presentation',
+        label: 'Oral Presentation SAP 2025',
+        date: 'May 2025',
+        title: 'Students Oral Presentation at UNSW Sydney (SAP 2025)',
+        description: 'Oral presentations by student teams at the University of New South Wales (UNSW), Sydney, Australia, as part of the Study Abroad Program (SAP) 2025.',
+        photos: [
+            { src: '/unsw-oral-presentation-roleverse.jpeg', caption: 'Team presentation: “Roleverse” — experience your career like video games' },
+            { src: '/unsw-oral-presentation-neuropacker.jpeg', caption: 'Team presentation: “NeuroPacker” — AI-powered return prediction before shipping' },
+            { src: '/unsw-oral-presentation-neuropacker-students.jpeg', caption: 'Students during the team presentations' },
+            { src: '/unsw-oral-presentation-billaboost.jpeg', caption: 'Team presentation: “Billaboost” — intelligent time and productivity tracking' },
+            { src: '/unsw-oral-presentation-sortease.jpeg', caption: 'Team presentation: “SortEase” — AI-powered inbox command center' },
+            { src: '/unsw-oral-presentation-architecture-diagram.jpeg', caption: 'Student presenting a system architecture diagram' },
+        ],
+    },
+    {
         id: 'media-coverage',
         label: 'Media Coverage SAP 2025',
         date: 'May 2025',
