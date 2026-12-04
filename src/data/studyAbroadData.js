@@ -1,9 +1,9 @@
-// Study Abroad Program — Australia (UNSW, Sydney)
+// Study Abroad Program — Australia 2025 (UNSW, Sydney)
 // To add a new day: copy one object in `days`, change the label/date/title/photos,
 // and put the photo files in the public folder.
 
 export const STUDY_ABROAD_PROGRAM = {
-    title: 'Study Abroad Program — Australia',
+    title: 'Study Abroad Program — Australia 2025',
     university: 'University of New South Wales (UNSW), Sydney',
     intro:
         'Students of the Institute of Engineering & Management (IEM), Kolkata, visited the University of New South Wales (UNSW), Sydney, Australia, as part of the Study Abroad Program. Photographs from each day of the programme are shared below.',
