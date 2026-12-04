@@ -149,6 +149,38 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
     {
+        id: 'lab-visit-3',
+        label: 'Lab Visit 3 SAP 2025',
+        date: 'May 2025',
+        title: 'Lab Visit 3 — Research Instrumentation Lab at UNSW Sydney (SAP 2025)',
+        description: 'Visit to a research instrumentation laboratory at the University of New South Wales (UNSW), Sydney, Australia, as part of the Study Abroad Program (SAP) 2025.',
+        photos: [
+            { src: '/unsw-lab-visit-3-stereo-microscope.jpeg', caption: 'Digital stereo microscope with camera attachment in the laboratory' },
+            { src: '/unsw-lab-visit-3-uv-vis-spectrophotometer.jpeg', caption: 'UV-Vis spectrophotometer and supporting equipment in the laboratory' },
+        ],
+    },
+    {
+        id: 'guest-lecture-ai-ml',
+        label: 'Guest Lecture SAP 2025',
+        date: 'June 2025',
+        title: 'Guest Lecture — “Rewriting the Rules of Learning: AI & ML in Modern Education” (SAP 2025)',
+        description: 'Guest lecture by Steve Solanki, CEO of Intuition SofTech and Siam SofTech Solutions, for the students of the Study Abroad Program (SAP) 2025 in Sydney, Australia.',
+        photos: [
+            { src: '/unsw-sap-guest-lecture-ai-ml-modern-education.jpeg', caption: 'Title slide: “Rewriting the Rules of Learning: AI & ML in Modern Education”' },
+            { src: '/unsw-sap-guest-lecture-speaker-about-me.jpeg', caption: 'Speaker introduction during the guest lecture' },
+        ],
+    },
+    {
+        id: 'smart-systems-symposium',
+        label: 'Smart Systems Symposium SAP 2025',
+        date: 'May 2025',
+        title: 'Smart Systems Symposium — AI, ML and Deep Learning (SAP 2025)',
+        description: 'Session at the Smart Systems Symposium attended by the students of the Study Abroad Program (SAP) 2025 in Sydney, Australia.',
+        photos: [
+            { src: '/unsw-sap-smart-systems-symposium-session.jpeg', caption: 'Students attending a session at the Smart Systems Symposium' },
+        ],
+    },
+    {
         id: 'media-coverage',
         label: 'Media Coverage SAP 2025',
         date: 'May 2025',
