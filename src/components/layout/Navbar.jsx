@@ -35,7 +35,7 @@ const navItems = [
         label: 'Study Abroad Program',
         path: '/study-abroad',
         children: [
-            { label: 'Australia', path: '/study-abroad/australia' },
+            { label: 'Australia 2025', path: '/study-abroad/australia' },
         ]
     },
     {
