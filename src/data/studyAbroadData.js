@@ -181,6 +181,50 @@ export const STUDY_ABROAD_DAYS = [
         ],
     },
     {
+        id: 'guest-lecture-machine-learning',
+        label: 'Guest Lecture: Machine Learning SAP 2025',
+        date: '30 May 2025',
+        title: 'Guest Lecture — Machine Learning: Supervised Learning (SAP 2025)',
+        description: 'Guest lecture on machine learning, covering supervised learning, delivered to the students of the Study Abroad Program (SAP) 2025 at UNSW Sydney, Australia.',
+        photos: [
+            { src: '/unsw-guest-lecture-machine-learning-supervised-learning.jpeg', caption: 'Guest speaker presenting “Machine Learning: Supervised Learning”' },
+            { src: '/unsw-guest-lecture-machine-learning-speaker.jpeg', caption: 'Guest speaker during the machine learning lecture' },
+        ],
+    },
+    {
+        id: 'guest-lecture-cybersecurity',
+        label: 'Guest Lecture: Cybersecurity SAP 2025',
+        date: '31 May 2025',
+        title: 'Guest Lecture — “Cybersmart: Building Awareness, Skills & Security Mindsets” (SAP 2025)',
+        description: 'Guest lecture on cybersecurity by Sayan Raha, Cybersecurity Test Lead, for the students of the Study Abroad Program (SAP) 2025 in Sydney, Australia.',
+        photos: [
+            { src: '/unsw-guest-lecture-cybersecurity-professional-overview.jpeg', caption: 'Speaker’s professional overview slide during the cybersecurity lecture' },
+            { src: '/unsw-guest-lecture-cybersecurity-cybersmart-session.jpeg', caption: 'Session on “Cybersmart: Building Awareness, Skills & Security Mindsets”' },
+        ],
+    },
+    {
+        id: 'guest-lecture-data-fabric-ai-foundry',
+        label: 'Guest Lecture: Data Fabric to AI Foundry SAP 2025',
+        date: '31 May 2025',
+        title: 'Guest Lecture — “From Data Fabric to AI Foundry: Building the Essential Infrastructure for Intelligent Systems” (SAP 2025)',
+        description: 'Guest lecture by Michael John Peña, Data and AI Director at Playtime Solutions, for the students of the Study Abroad Program (SAP) 2025 in Sydney, Australia.',
+        photos: [
+            { src: '/unsw-guest-lecture-data-fabric-speaker-introduction.jpeg', caption: 'Speaker introduction at the start of the lecture' },
+            { src: '/unsw-guest-lecture-data-fabric-ai-foundry-session.jpeg', caption: 'Title slide: “From Data Fabric to AI Foundry”' },
+        ],
+    },
+    {
+        id: 'group-photographs-campus',
+        label: 'Group Photographs SAP 2025',
+        date: 'May 2025',
+        title: 'Group Photographs — SAP 2025 Students at the UNSW Campus',
+        description: 'Group photographs of the students and faculty of the Study Abroad Program (SAP) 2025 at the University of New South Wales (UNSW), Sydney, Australia.',
+        photos: [
+            { src: '/unsw-sap-group-photo-campus-steps-1.jpeg', caption: 'SAP 2025 students and faculty on the UNSW campus steps' },
+            { src: '/unsw-sap-group-photo-campus-steps-2.jpeg', caption: 'SAP 2025 group photograph at the UNSW campus' },
+        ],
+    },
+    {
         id: 'media-coverage',
         label: 'Media Coverage SAP 2025',
         date: 'May 2025',
